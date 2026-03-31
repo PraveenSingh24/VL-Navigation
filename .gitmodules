@@ -1,0 +1,6 @@
+[submodule "VL-Navigation-Simulation"]
+	path = VL-Navigation-Simulation
+	url = https://github.com/PraveenSingh24/VL-Navigation-Simulation.git
+[submodule "VL-Navigation-RealWorld"]
+	path = VL-Navigation-RealWorld
+	url = https://github.com/PraveenSingh24/VL-Navigation-RealWorld.git
